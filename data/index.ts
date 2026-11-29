@@ -72,6 +72,22 @@ export const gridItems = [
 export const projects = [
   {
     id: 1,
+    title: "LearningBuddha",
+    des: "Full-stack EdTech LMS, E-Counselling & CRM platform featuring live Jitsi classes, 13-role RBAC, Kanban sales pipelines, and automated RazorpayX payouts.",
+    img: "learningbuddha.png",
+    iconLists: ["next.svg", "nestjs.svg", "ts.svg", "tail.svg", "prisma.svg", "PostgreSQL.png", "gsap.svg"],
+    link: "https://learningbuddha.in",
+  },
+  {
+    id: 2,
+    title: "LivTrak",
+    des: "Multi-tenant SaaS & Flutter mobile platform digitizing garment manufacturing across 26 production stages with WIP challans, BOM & vector PDF reports.",
+    img: "livtrak.png",
+    iconLists: ["flutter.svg", "nestjs.svg", "ts.svg", "prisma.svg", "PostgreSQL.png", "dock.svg"],
+    link: "https://github.com/TheKunalBose/GFP",
+  },
+  {
+    id: 3,
     title: "StackForge-Terraform-Infra",
     des: "An AWS EKS-based infrastructure built with Terraform. Features modular architecture, automated Jenkins setup, and CI/CD pipeline for seamless Kubernetes deployments.",
     img: "sftf.png",
@@ -79,7 +95,7 @@ export const projects = [
     link: "https://github.com/TheKunalBose/StackForge-Terraform-Infra",
   },
   {
-    id: 2,
+    id: 4,
     title: "StackForge-k8s-Deployement ",
     des: "Production-grade Kubernetes deployment for StackForge on AWS EKS with secure secrets, PostgreSQL, Ingress routing, health checks, and rolling updates.",
     img: "sfk8s.png",
@@ -87,7 +103,7 @@ export const projects = [
     link: "https://github.com/TheKunalBose/StackForge-k8s-Deployement",
   },
   {
-    id: 3,
+    id: 5,
     title: "AWS Multi-Region Architecture",
     des: "an active-active AWS multi-region architecture using Terraform. It includes modular infrastructure, automated Jenkins installation, and a CI/CD pipeline for seamless deployment",
     img: "awsm.png",
@@ -95,7 +111,7 @@ export const projects = [
     link: "https://github.com/TheKunalBose/AWS-Architechure-MultiRegion",
   },
   {
-    id: 4,
+    id: 6,
     title: "Shoppy_dashboard",
     des: "Fully responsive and customisable Admin dashboard created using advanced Reactjs, React Context APIs, Syncfusion and Tailwind CSS",
     img: "shp.png",
@@ -103,7 +119,7 @@ export const projects = [
     link: "https://github.com/TheKunalBose/Shoppy_dashboard",
   },
   {
-    id: 5,
+    id: 7,
     title: "Terraform-CI-CD-Pipeline-Azure",
     des: "The terraform-CICD repository automates infrastructure deployment using Terraform, streamlining provisioning and management. It defines network resources as code, ensuring consistency, scalability, and efficient CI/CD workflows. The project enhances infrastructure automation by reducing manual effort and enabling seamless deployments",
     img: "tfCICD.png",
@@ -111,7 +127,7 @@ export const projects = [
     link: "https://github.com/TheKunalBose/Terraform-CI-CD-Pipeline-Azure",
   },
   {
-    id: 6,
+    id: 8,
     title: "Credit Card Fraud Detectector",
     des: "Prediction model which predicts the safety of the transaction with some user input.",
     img: "ccfd.png",

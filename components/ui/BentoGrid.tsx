@@ -51,7 +51,7 @@ const learningItems = [
 
 // ─── Stats ────────────────────────────────────────────────────────
 const stats = [
-  { value: "6+", label: "Projects" },
+  { value: "8+", label: "Projects" },
   { value: "2+", label: "Years" },
   { value: "5+", label: "Certifications" },
 ];

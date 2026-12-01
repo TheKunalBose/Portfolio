@@ -118,6 +118,14 @@
   }
 }
 
+.animate-marquee-stream {
+  animation: marquee-scroll 32s linear infinite;
+}
+
+.animate-marquee-stream:hover {
+  animation-play-state: paused;
+}
+
 /* ── Animated starfield background ── */
 .starfield-layer {
   position: absolute;

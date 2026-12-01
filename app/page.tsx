@@ -8,6 +8,7 @@ import Footer from "@/components/Footer";
 import Clients from "@/components/Clients";
 import Approach from "@/components/Approach";
 import Experience from "@/components/Experience";
+import Certifications from "@/components/Certifications";
 import RecentProjects from "@/components/RecentProjects";
 import { FloatingNav } from "@/components/ui/FloatingNavbar";
 import SectionReveal from "@/components/ui/SectionReveal";
@@ -36,6 +37,9 @@ const Home = () => {
         </SectionReveal>
         <SectionReveal>
           <Experience />
+        </SectionReveal>
+        <SectionReveal>
+          <Certifications />
         </SectionReveal>
         <SectionReveal>
           <Approach />
